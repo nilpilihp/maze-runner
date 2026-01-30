@@ -1,0 +1,5 @@
+{
+  "name": "Maze Runner",
+  "description": "An interactive educational platform for visualizing pathfinding algorithms including wall-follower logic, BFS, DFS, and A* through a custom maze simulator. Features both robot simulation mode and graph search algorithms with step-by-step playback, editable maze design, and real-time algorithm comparison."
+}
+
